@@ -1,9 +1,5 @@
 <!-- ══════════════════════════════ HEADER ══════════════════════════════ -->
 
-<a href="https://chauthevi.vercel.app/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Ch%C3%A2u%20Th%E1%BA%BF%20V%C4%A9&fontSize=52&fontAlignY=38&desc=AI%2FML%20Researcher%20%E2%80%94%20Building%20intelligent%20systems%20that%20matter&descAlignY=62&descAlign=50&animation=twinkling&fontColor=ffffff" alt="banner" />
-</a>
-
 <p align="center">
   <a href="https://chauthevi.vercel.app/">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=7C5CFF&center=true&vCenter=true&width=720&lines=First+Author+%40+SOICT+2025+%E2%80%A2+Springer+CCIS+(Scopus);Top+30+Finalist+%E2%80%94+Data+for+Life+2025;Jensen+Huang+NVIDIA+Scholarship+2025;Computer+Science+Honors+%40+UIT%2C+VNU-HCM" alt="headline" />
