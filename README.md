@@ -185,15 +185,8 @@ I'm a **final-year Computer Science Honors student** at [UIT — VNU-HCM](https:
 ## GitHub stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=chauthevi2004&show_icons=true&hide_border=true&bg_color=08090D&title_color=7C5CFF&icon_color=38E1FF&text_color=C9D1D9&ring_color=7C5CFF" />
   <img height="180" src="https://streak-stats.demolab.com?user=chauthevi2004&hide_border=true&background=08090D&stroke=1A1A23&ring=7C5CFF&fire=38E1FF&currStreakNum=FFFFFF&sideNums=C9D1D9&sideLabels=C9D1D9&currStreakLabel=7C5CFF&dates=8B949E" />
 </p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chauthevi2004&layout=compact&hide_border=true&bg_color=08090D&title_color=7C5CFF&text_color=C9D1D9&langs_count=8" />
-</p>
-
-<br />
 
 <!-- ══════════════════════════════ FOOTER ══════════════════════════════ -->
 
